@@ -26,7 +26,8 @@ vanilla-js-todo-app/
 ```
 
 ## 🚀 Live Demo
-🔗 **Live Site:** *(Will be updated after GitHub Pages deployment)*
+🔗 **Live Site:** [https://ganes-git.github.io/vanilla-js-todo-app/](https://ganes-git.github.io/vanilla-js-todo-app/)
+
 
 ## 🛠️ How to Run Locally
 1. Clone this repository or download the source code.

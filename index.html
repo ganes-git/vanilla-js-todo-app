@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio & Task Manager</title>
+  <meta name="description" content="A premium personal portfolio website featuring a built-in highly interactive vanilla JS task manager.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Google Fonts for Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  
+  <!-- JavaScript Logic -->
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-background"></div>
+  <main>
+    <!-- Section 1: Hero/Welcome -->
+    <section id="welcome" aria-label="Welcome section">
+      <div class="welcome-card">
+        <h1>My Portfolio</h1>
+        <p>A simple portfolio with a built-in task manager.</p>
+        <div class="portfolio-links">
+          <a href="#" class="portfolio-link">About Me</a>
+          <a href="#" class="portfolio-link">Projects</a>
+          <a href="#" class="portfolio-link">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: To-Do App -->
+    <section id="todo-app" aria-label="To-Do List Application">
+      <div class="todo-card">
+        <h2>My To-Do List</h2>
+
+        <!-- Input area -->
+        <div class="todo-input-area">
+          <label for="todo-input">Add a new task:</label>
+          <div class="input-wrapper">
+            <input type="text" id="todo-input" placeholder="What needs to be done?"
+                   aria-label="New task input" maxlength="200" />
+            <button id="add-btn" aria-label="Add task">Add Task</button>
+          </div>
+        </div>
+
+        <!-- Filter buttons -->
+        <div class="todo-filters" role="group" aria-label="Filter tasks">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- Task count -->
+        <p id="task-count" aria-live="polite"></p>
+
+        <!-- The task list — JS will populate this -->
+        <ul id="todo-list" aria-label="Task list" aria-live="polite"></ul>
+
+        <!-- Clear completed -->
+        <button id="clear-completed-btn">Clear Completed</button>
+      </div>
+    </section>
+  </main>
+  
+  <footer>
+    <p>&copy; 2026 Personal Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
